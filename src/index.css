@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Garante o fundo escuro na tela toda */
+body {
+  @apply bg-slate-950;
+  margin: 0;
+  padding: 0;
+}
